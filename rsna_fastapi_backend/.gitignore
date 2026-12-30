@@ -1,0 +1,26 @@
+# Python environment and editor files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+.idea/
+.vscode/
+
+# Research assets: never include in a source-only repository
+/models/*
+!/models/README.txt
+/samples/*
+!/samples/README.txt
+/data/
+*.pt
+*.pth
+*.ckpt
+*.dcm
+*.log
+installed_versions.txt
+verification_explanations.json
+COLAB_VERIFICATION.json
+*.zip
